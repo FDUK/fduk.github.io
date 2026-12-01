@@ -269,7 +269,6 @@ Newcastle	54.978252	-1.61778	23 February 1860	Lecture Room, Nelson Street	Red
 Morpeth	55.169418	-1.69143	24 February 1860	Independent Chapel	Red
 Cullercoats	55.034908	-1.43307	25 February 1860	Infant School	Red
 Halifax	53.72438	-1.86158	28 February 1860	New Church, Square Road	Red
-Wortley	53.49027	-1.53793	9 March 1860	Wesleyan Free Church, Greenside	Red
 Leeds	53.800755	-1.549077	12 March 1860	Evening	Red
 Bradford	53.795982	-1.759398	13 March 1860	Mechanics' Institute	Red
 Leeds	53.800755	-1.549077	16 March 1860	Stock Exchange Hall	Red
